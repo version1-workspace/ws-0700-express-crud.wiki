@@ -1,24 +1,32 @@
 ## エンドポイント
 
+#### auth
+
+| NO | METHOD | PATH | 説明 |
+| --- | ------ | ------ | ----- |
+| 1  | POST    | /auth/signup | ユーザ作成用 |
+| 2  | POST    | /auth/login | 認証用 |
+
+
 #### user
 
 | NO | METHOD | PATH | 説明 |
 | --- | ------ | ------ | ----- |
-| 1  | POST    | /user/auth | 認証用 |
-| 2  | GET | /user | ユーザ詳細情報 |
-| 3 | POST | /user | ユーザ登録 |
-| 4 | PATCH | /user | ユーザ情報更新 |
-| 5 | DELETE | /user | ユーザ削除 |
+| 1  | GET | /user | ユーザ詳細情報 |
+| 2 | POST | /user | ユーザ登録 |
+| 3 | PATCH | /user | ユーザ情報更新 |
+| 4 | DELETE | /user | ユーザ削除 |
+| 5 | GET | /user/posts | ユーザの投稿一覧 |
 
-#### blog
+#### posts
 
 | NO | METHOD | PATH | 説明 |
 | --- | ------ | ------ | ----- |
-| 1 | GET | /blog/articles | 記事一覧 |
-| 2 | GET | /blog/articles/:id | 記事詳細 |
-| 3 | POST | /blog/articles | 記事作成 |
-| 4 | PATCH | /blog/articles/:id | 記事更新 |
-| 5 | DELETE | /blog/articles/:id | 記事削除 |
+| 1 | GET | /posts | 記事一覧 |
+| 2 | GET | /posts/:id | 記事詳細 |
+| 3 | POST | /posts | 記事作成 |
+| 4 | PATCH | /posts/:id | 記事更新 |
+| 5 | DELETE | /posts/:id | 記事削除 |
 
 
 ## テーブル
@@ -35,7 +43,7 @@
 | createdAt | datetime | true | - | - | |
 | updatedAt | datetime | true | - |  - ||
 
-#### blogs
+#### posts
 
 | NAME | TYPE | NOT NULL |  DEFAULT | FORIGN KEY | MEMO |
 | --- | ------ | ------ | ----- | ----- |----- |
@@ -47,12 +55,12 @@
 | createdAt | datetime | true | - |  - | |
 | updatedAt | datetime | true | - |  - | |
 
-#### user_categories
+#### post_categories
 
 | NAME | TYPE | NOT NULL |  DEFAULT | FORIGN KEY | MEMO |
 | --- | ------ | ------ | ----- | ----- |----- |
 | id | integer | true | - | |
-| userId | integer | true | - | to users.id | |
+| postId | integer | true | - | to users.id | |
 | categoryId | integer | true | - | to categories.id | |
 | createdAt | datetime | true | - |  - | |
 | updatedAt | datetime | true | - |  - | |
