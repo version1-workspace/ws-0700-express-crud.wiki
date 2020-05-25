@@ -22,9 +22,9 @@
 
 | NO | METHOD | PATH | 説明 | |
 | --- | ------ | ------ | ----- | ---- |
-| 1 | GET | /posts | 記事一覧 | |
-| 2 | GET | /posts/:id | 記事詳細 | |
-| 3 | POST | /posts | 記事作成 | ※カテゴリの情報も一緒に返す |
+| 1 | GET | /posts | 記事一覧 | ※カテゴリの情報も一緒に返す |
+| 2 | GET | /posts/:id | 記事詳細 | ※カテゴリの情報も一緒に返す |
+| 3 | POST | /posts | 記事作成 |  |
 | 4 | PATCH | /posts/:id | 記事更新 | |
 | 5 | DELETE | /posts/:id | 記事削除 | |
 
