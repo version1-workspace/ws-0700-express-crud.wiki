@@ -3,7 +3,11 @@
 
 ## Docker上のMySQL構築手順
 
-```
+```bash
+// MySQLコンテナを起動
+$ docker run -d -v $PWD/data:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=password mysql-ja
+// Databaseに接続
+$ mysql -h 127.0.0.1 -u root -ppassword
 ```
 
 ## データベースの概念理解
