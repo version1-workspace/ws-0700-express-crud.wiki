@@ -16,7 +16,7 @@
 | 2 | POST | /user | ユーザ登録 | |
 | 3 | PATCH | /user | ユーザ情報更新 | |
 | 4 | DELETE | /user | ユーザ削除 | |
-| 5 | GET | /user/posts | ユーザの投稿一覧 | |
+| 5 | GET | /user/posts | ユーザの投稿一覧 | ※カテゴリの情報も一緒に返す |
 
 #### posts
 
@@ -24,7 +24,7 @@
 | --- | ------ | ------ | ----- | ---- |
 | 1 | GET | /posts | 記事一覧 | |
 | 2 | GET | /posts/:id | 記事詳細 | |
-| 3 | POST | /posts | 記事作成 | |
+| 3 | POST | /posts | 記事作成 | ※カテゴリの情報も一緒に返す |
 | 4 | PATCH | /posts/:id | 記事更新 | |
 | 5 | DELETE | /posts/:id | 記事削除 | |
 
