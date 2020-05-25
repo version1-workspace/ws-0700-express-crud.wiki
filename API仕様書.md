@@ -2,31 +2,31 @@
 
 #### auth
 
-| NO | METHOD | PATH | 説明 |
-| --- | ------ | ------ | ----- |
-| 1  | POST    | /auth/signup | ユーザ作成用 |
-| 2  | POST    | /auth/login | 認証用 |
+| NO | METHOD | PATH | 説明 | 備考 |
+| --- | ------ | ------ | ----- | |
+| 1  | POST    | /auth/signup | ユーザ作成用 | |
+| 2  | POST    | /auth/login | 認証用 | |
 
 
 #### user
 
-| NO | METHOD | PATH | 説明 |
-| --- | ------ | ------ | ----- |
-| 1  | GET | /user | ユーザ詳細情報 |
-| 2 | POST | /user | ユーザ登録 |
-| 3 | PATCH | /user | ユーザ情報更新 |
-| 4 | DELETE | /user | ユーザ削除 |
-| 5 | GET | /user/posts | ユーザの投稿一覧 |
+| NO | METHOD | PATH | 説明 | |
+| --- | ------ | ------ | ----- | |
+| 1  | GET | /user | ユーザ詳細情報 | |
+| 2 | POST | /user | ユーザ登録 | |
+| 3 | PATCH | /user | ユーザ情報更新 | |
+| 4 | DELETE | /user | ユーザ削除 | |
+| 5 | GET | /user/posts | ユーザの投稿一覧 | |
 
 #### posts
 
-| NO | METHOD | PATH | 説明 |
-| --- | ------ | ------ | ----- |
-| 1 | GET | /posts | 記事一覧 |
-| 2 | GET | /posts/:id | 記事詳細 |
-| 3 | POST | /posts | 記事作成 |
-| 4 | PATCH | /posts/:id | 記事更新 |
-| 5 | DELETE | /posts/:id | 記事削除 |
+| NO | METHOD | PATH | 説明 | |
+| --- | ------ | ------ | ----- | |
+| 1 | GET | /posts | 記事一覧 | |
+| 2 | GET | /posts/:id | 記事詳細 | |
+| 3 | POST | /posts | 記事作成 | |
+| 4 | PATCH | /posts/:id | 記事更新 | |
+| 5 | DELETE | /posts/:id | 記事削除 | |
 
 
 ## テーブル
