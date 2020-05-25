@@ -2,8 +2,8 @@
 
 #### auth
 
-| NO | METHOD | PATH | 説明 | 備考 |
-| --- | ------ | ------ | ----- | |
+| NO | METHOD | PATH | 説明 | 備考 | |
+| --- | ------ | ------ | ----- | ---- |
 | 1  | POST    | /auth/signup | ユーザ作成用 | |
 | 2  | POST    | /auth/login | 認証用 | |
 
