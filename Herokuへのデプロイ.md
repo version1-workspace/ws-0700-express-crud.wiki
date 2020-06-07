@@ -13,6 +13,13 @@ https://devcenter.heroku.com/articles/heroku-cli
 $ brew tap heroku/brew && brew install heroku
 $ heroku -v # インストールされたか確認
 ```
+#### 3. heroku アプリを作成
+
+```bash
+# アプリの作成
+$ cd [リポジトリのディレクトリ]
+$ heroku create
+```
 
 #### 4. heroku cliをclear dbアドオンを追加(MySQLをインストール) インストール
 
