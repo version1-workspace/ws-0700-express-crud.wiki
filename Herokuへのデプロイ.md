@@ -18,6 +18,7 @@ $ heroku -v # インストールされたか確認
 ```bash
 # アプリの作成
 $ cd [リポジトリのディレクトリ]
+$ heroku login
 $ heroku create
 ```
 
