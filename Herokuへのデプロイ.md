@@ -30,5 +30,10 @@ heroku config | grep CLEARDB_DATABASE_URL
 ```
 
 #### 5. heroku cliで環境変数を設定
+
+DB接続用の情報を環境変数で設定
+[Herokuで環境変数を設定する方法](https://qiita.com/kazuhikoyamashita/items/2c3c31155e98675f780f)
+
 #### 6. Procfile（アプリを起動するためのファイル）を追加
-#### 7. テスト
+
+Procfileにアプリを起動するためのコマンドを追加
