@@ -33,8 +33,6 @@
 }
 ```
 
-#### /auth/login
-
 
 ### user
 
