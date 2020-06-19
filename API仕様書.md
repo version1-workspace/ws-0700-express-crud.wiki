@@ -2,15 +2,41 @@
 
 **※ /auth配下以外ののエンドポイントは必ず認証（ログイン）を挟むようにしてください。**
 
-#### auth
+### auth
 
 | NO | METHOD | PATH | 説明 | 備考 |
 | --- | ------ | ------ | ----- | --- |
 | 1  | POST    | /auth/signup | ユーザ作成用 | |
 | 2  | POST    | /auth/login | 認証用 | |
 
+#### パラメータ
 
-#### user
+- /auth/signup
+
+```json
+{
+  "user":  {
+    "loginId": "hoge@example.com",
+    "name": "hoge",
+    "iconUrl": "http://localhost",
+    "password": "password"
+  }
+}
+```
+
+- /auth/login
+
+```json
+{
+    "loginId": "hoge@example.com",
+    "password": "password"
+}
+```
+
+#### /auth/login
+
+
+### user
 
 | NO | METHOD | PATH | 説明 | 備考 |
 | --- | ------ | ------ | ----- | ---- |
@@ -20,7 +46,7 @@
 | 4 | DELETE | /user | ユーザ削除 | |
 | 5 | GET | /user/posts | ユーザの投稿一覧 | ※カテゴリの情報も一緒に返す, ステータスをクエリパラメータで絞り込み |
 
-#### posts
+### posts
 
 | NO | METHOD | PATH | 説明 | 備考 |
 | --- | ------ | ------ | ----- | ---- |
