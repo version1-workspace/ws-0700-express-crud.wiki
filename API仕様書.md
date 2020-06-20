@@ -55,3 +55,31 @@
 | 4 | PATCH | /posts/:id | 記事更新 | |
 | 5 | DELETE | /posts/:id | 記事削除 | |
 
+
+#### パラメータ
+
+- POST /posts
+
+```json
+{
+  "post": {
+    "title": "title",
+    "body": "body",
+    "status": 0,
+    "categoryIds": [1, 2]
+  }
+}
+```
+
+- PATCH /posts
+
+```json
+{
+  "post": {
+    "title": "title",
+    "body": "body",
+    "status": 0,
+    "categoryIds": []
+  }
+}
+```
